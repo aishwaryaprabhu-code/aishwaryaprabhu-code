@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Aishwarya 👋
 
-<!--
-**aishwaryaprabhu-code/aishwaryaprabhu-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech CSE (AI and ML) student at SRM University AP. I'm building my skills in software development and machine learning.
 
-Here are some ideas to get you started:
+## What I'm working on
+- Data structures and algorithms in Java (LeetCode practice, in `dsa-java`)
+- Python, pandas, NumPy and scikit-learn (`python-practice`)
+- My first ML project: Titanic survival prediction
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+Java, Python, SQL (learning), Git and GitHub, pandas, NumPy, Matplotlib, scikit-learn (learning)
+
+## Projects
+| Project | What it is |
+|---|---|
+| [titanic-survival-prediction](https://github.com/aishwaryaprabhu-code/titanic-survival-prediction) | An end-to-end ML project with an honest evaluation |
+| [dsa-java](https://github.com/aishwaryaprabhu-code/dsa-java) | Java solutions for data structures and algorithms |
+| [python-practice](https://github.com/aishwaryaprabhu-code/python-practice) | Python learning, notebooks and Unix notes |
+
