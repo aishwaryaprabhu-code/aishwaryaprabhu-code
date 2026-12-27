@@ -24,12 +24,9 @@
 
 ## 🚀 Projects
 
-### ✅ [Titanic Survival Prediction](https://github.com/aishwaryaprabhu-code/titanic-survival-prediction) (Completed)
-
-A machine learning project that predicts whether a Titanic passenger survived, built with Python and scikit-learn.
-
 <p align="center">
 <a href="https://github.com/aishwaryaprabhu-code/dsa-java"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=aishwaryaprabhu-code&i=0&r=dsa-java&mode=light&v=2026-12-27" /><img src="https://www.gitskins.com/api/section/pet-card?username=aishwaryaprabhu-code&i=0&r=dsa-java&mode=dark&v=2026-12-27" width="49%" alt="dsa-java: Java DSA practice for placements" /></picture></a>
+<a href="https://github.com/aishwaryaprabhu-code/titanic-survival-prediction"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=aishwaryaprabhu-code&i=1&r=titanic-survival-prediction&mode=light&v=2026-12-27" /><img src="https://www.gitskins.com/api/section/pet-card?username=aishwaryaprabhu-code&i=1&r=titanic-survival-prediction&mode=dark&v=2026-12-27" width="49%" alt="titanic-survival-prediction" /></picture></a>
 <a href="https://github.com/aishwaryaprabhu-code/python-practice"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=aishwaryaprabhu-code&i=2&r=python-practice&mode=light&v=2026-12-27" /><img src="https://www.gitskins.com/api/section/pet-card?username=aishwaryaprabhu-code&i=2&r=python-practice&mode=dark&v=2026-12-27" width="49%" alt="python-practice: Python learning from scratch" /></picture></a>
 </p>
 
