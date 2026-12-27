@@ -5,13 +5,14 @@
 
 <p align="center"><sub>My pet grows with my real contributions: a 13-week streak fills its meter, a full year of weeks makes it glow, and two quiet weeks put it to sleep until my next commit.</sub></p>
 
-<h2 align="center">Hi, I'm Aishwarya 👋</h2>
-
-<p align="center">CSE (AI and ML) student · Learning Java, Python and machine learning</p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-about?username=aishwaryaprabhu-code&mode=light&v=2026-12-27" />
+  <img src="https://www.gitskins.com/api/section/pet-about?username=aishwaryaprabhu-code&mode=dark&v=2026-12-27" width="100%" alt="About AISHWARYA P: CSE (AI and ML) student. Learning Java, Python and machine learning" />
+</picture>
 
 ---
 
-## 🛠️ Tech Stack
+ 🛠️ Tech Stack
 
 <p align="center">
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
@@ -22,7 +23,7 @@
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
 </p>
 
-## 🚀 Projects
+
 
 <p align="center">
 <a href="https://github.com/aishwaryaprabhu-code/dsa-java"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=aishwaryaprabhu-code&i=0&r=dsa-java&mode=light&v=2026-12-27" /><img src="https://www.gitskins.com/api/section/pet-card?username=aishwaryaprabhu-code&i=0&r=dsa-java&mode=dark&v=2026-12-27" width="49%" alt="dsa-java: Java DSA practice for placements" /></picture></a>
@@ -30,7 +31,7 @@
 <a href="https://github.com/aishwaryaprabhu-code/python-practice"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=aishwaryaprabhu-code&i=2&r=python-practice&mode=light&v=2026-12-27" /><img src="https://www.gitskins.com/api/section/pet-card?username=aishwaryaprabhu-code&i=2&r=python-practice&mode=dark&v=2026-12-27" width="49%" alt="python-practice: Python learning from scratch" /></picture></a>
 </p>
 
-## 📈 Activity
+
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-log?username=aishwaryaprabhu-code&mode=light&v=2026-12-27" />
