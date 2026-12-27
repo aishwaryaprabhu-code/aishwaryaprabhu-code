@@ -15,7 +15,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-stack?username=aishwaryaprabhu-code&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/pet-stack?username=aishwaryaprabhu-code&mode=dark&v=2026-11-11" width="100%" alt="Languages: Jupyter Notebook, Java" />
+  <img src="https://www.gitskins.com/api/section/pet-stack?username=aishwaryaprabhu-code&mode=dark&v=2026-11-11" width="100%" alt="Languages: Python, Java" />
 </picture>
 
 <picture>
