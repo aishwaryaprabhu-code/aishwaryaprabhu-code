@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2575FC&center=true&width=520&lines=CSE+AI+and+ML+student;Learning+Java+and+Python;Building+ML+projects+one+commit+at+a+time" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2575FC&center=true&width=520&lines=CSE+AI+and+ML+student;Learning+Java+and+Python;Building+ML+projects" />
 </p>
 
 ## About me
@@ -37,4 +37,4 @@ Neural networks, SQL, PyTorch, and working with LLM APIs.
 </p>
 
 ## Contact
-LinkedIn: [add your link]
+LinkedIn: 
