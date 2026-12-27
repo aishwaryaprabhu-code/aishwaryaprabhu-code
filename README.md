@@ -12,7 +12,12 @@
 
 ---
 
- 🛠️ Tech Stack
+🛠️ Tech Stack
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-stack?username=aishwaryaprabhu-code&mode=light&v=2026-12-27" />
+  <img src="https://www.gitskins.com/api/section/pet-stack?username=aishwaryaprabhu-code&mode=dark&v=2026-12-27" width="100%" alt="Languages: Python, Java" />
+</picture>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
@@ -24,13 +29,11 @@
 </p>
 
 
-
 <p align="center">
 <a href="https://github.com/aishwaryaprabhu-code/dsa-java"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=aishwaryaprabhu-code&i=0&r=dsa-java&mode=light&v=2026-12-27" /><img src="https://www.gitskins.com/api/section/pet-card?username=aishwaryaprabhu-code&i=0&r=dsa-java&mode=dark&v=2026-12-27" width="49%" alt="dsa-java: Java DSA practice for placements" /></picture></a>
 <a href="https://github.com/aishwaryaprabhu-code/titanic-survival-prediction"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=aishwaryaprabhu-code&i=1&r=titanic-survival-prediction&mode=light&v=2026-12-27" /><img src="https://www.gitskins.com/api/section/pet-card?username=aishwaryaprabhu-code&i=1&r=titanic-survival-prediction&mode=dark&v=2026-12-27" width="49%" alt="titanic-survival-prediction" /></picture></a>
 <a href="https://github.com/aishwaryaprabhu-code/python-practice"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=aishwaryaprabhu-code&i=2&r=python-practice&mode=light&v=2026-12-27" /><img src="https://www.gitskins.com/api/section/pet-card?username=aishwaryaprabhu-code&i=2&r=python-practice&mode=dark&v=2026-12-27" width="49%" alt="python-practice: Python learning from scratch" /></picture></a>
 </p>
-
 
 
 <picture>
