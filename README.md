@@ -12,7 +12,6 @@
 
 ---
 
-🛠️ Tech Stack
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-stack?username=aishwaryaprabhu-code&mode=light&v=2026-12-27" />
