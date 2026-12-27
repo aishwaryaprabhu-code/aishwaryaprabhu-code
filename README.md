@@ -1,40 +1,28 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,100:2575fc&height=150&section=header&text=Aishwarya%20P&fontSize=44&fontColor=ffffff" />
-</p>
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=aishwaryaprabhu-code"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-device?username=aishwaryaprabhu-code&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-device?username=aishwaryaprabhu-code&mode=dark&v=2026-11-11" width="100%" alt="AISHWARYA P's code pet" />
+</picture></a>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2575FC&center=true&width=520&lines=CSE+AI+and+ML+student;Learning+Java+and+Python;Building+ML+projects" />
-</p>
+<sub>My pet grows with my real contributions: a 13-week streak fills its meter, a full year of weeks makes it glow, and two quiet weeks put it to sleep until my next commit.</sub>
 
-## About me
-B.Tech CSE (AI and ML) student at SRM University AP. I enjoy turning data into something useful, and I'm building my skills in software development and machine learning.
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-about?username=aishwaryaprabhu-code&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-about?username=aishwaryaprabhu-code&mode=dark&v=2026-11-11" width="100%" alt="About AISHWARYA P: CSE (AI and ML) student. · Learning Java, Python and machine learning" />
+</picture>
 
-## Tech I use
-<p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" />
-</p>
+<a href="https://github.com/aishwaryaprabhu-code/dsa-java"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=aishwaryaprabhu-code&i=0&r=dsa-java&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=aishwaryaprabhu-code&i=0&r=dsa-java&mode=dark&v=2026-11-11" width="49%" alt="dsa-java: Java DSA practice for placements" /></picture></a> <a href="https://github.com/aishwaryaprabhu-code/titanic-survival-prediction"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=aishwaryaprabhu-code&i=1&r=titanic-survival-prediction&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=aishwaryaprabhu-code&i=1&r=titanic-survival-prediction&mode=dark&v=2026-11-11" width="49%" alt="titanic-survival-prediction: " /></picture></a>
+<a href="https://github.com/aishwaryaprabhu-code/python-practice"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=aishwaryaprabhu-code&i=2&r=python-practice&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=aishwaryaprabhu-code&i=2&r=python-practice&mode=dark&v=2026-11-11" width="49%" alt="python-practice: Python learning from scratch." /></picture></a>
 
-## Projects
-| Project | What it does |
-|---|---|
-| [titanic-survival-prediction](https://github.com/aishwaryaprabhu-code/titanic-survival-prediction) | Predicts survival, with a baseline and honest evaluation |
-| [dsa-java](https://github.com/aishwaryaprabhu-code/dsa-java) | Data structures and algorithms in Java |
-| [python-practice](https://github.com/aishwaryaprabhu-code/python-practice) | Python learning, notebooks and Unix notes |
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-stack?username=aishwaryaprabhu-code&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-stack?username=aishwaryaprabhu-code&mode=dark&v=2026-11-11" width="100%" alt="Languages: Jupyter Notebook, Java" />
+</picture>
 
-## Currently learning
-Neural networks, SQL, PyTorch, and working with LLM APIs.
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-log?username=aishwaryaprabhu-code&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-log?username=aishwaryaprabhu-code&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-## My GitHub stats
-<p align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=aishwaryaprabhu-code&show_icons=true&theme=tokyonight" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aishwaryaprabhu-code&layout=compact&theme=tokyonight" />
-</p>
+<a href="https://github.com/aishwaryaprabhu-code">GitHub</a>
 
-## Contact
-LinkedIn: 
+<sub>Code Pet · fed by my real contributions · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=aishwaryaprabhu-code">GitSkins</a></sub>
